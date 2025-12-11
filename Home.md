@@ -7,7 +7,7 @@ Ce wiki présente :
 - son mode d’utilisation,
 - la documentation de l’API (si applicable).
 
-## Navigation
-- [[Installation]]
-- [[Usage]]
-- [[API]]
+## Navigation 
+-  [Installation](./Installation)
+-  [Usage](./Usage)
+-  [API](./API)
